@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="main-theme">
+
+<header>
+  <h1>Dashboard</h1>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<div class="dashboard-center">
+
+  <div class="dashboard-box">
+
+    <h2>Your Classrooms</h2>
+
+    <div id="classList" class="class-grid"></div>
+
+    <div class="create-class">
+      <input type="text" id="className" placeholder="New Classroom Name">
+      <button onclick="createClassroom()">Create Classroom</button>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

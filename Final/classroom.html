@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Classroom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="main-theme">
+
+<header>
+  <h1 id="classTitle">Classroom</h1>
+  <button onclick="goBack()">← Back</button>
+</header>
+
+<div class="controls">
+  <select id="seatCount" class="seat-count-select">
+    <option value="10">10 Seats</option>
+    <option value="15">15 Seats</option>
+    <option value="20">20 Seats</option>
+    <option value="25">25 Seats</option>
+    <option value="30" selected>30 Seats</option>
+    <option value="35">35 Seats</option>
+    <option value="40">40 Seats</option>
+    <option value="50">50 Seats</option>
+  </select>
+
+  <input type="number" id="customSeats" class="custom-seats-input" placeholder="Custom seats (1-100)" min="1" max="100">
+
+  <button onclick="generateSeatsWithCount()">Generate Seats</button>
+  <button onclick="randomizeSeats()">Random</button>
+  
+  <select id="layout" onchange="changeLayout()">
+    <option value="grid">Grid</option>
+    <option value="spaced">Spaced Grid</option>
+    <option value="lecture">Lecture</option>
+    <option value="u-shape">U-Shape</option>
+    <option value="circle">Circle</option>
+  </select>
+
+  <button onclick="saveClassroom()">Save</button>
+  <button onclick="printAttendance()">Print</button>
+</div>
+
+<div class="counters">
+  <span id="presentCount">Present: 0</span>
+  <span id="lateCount">Late: 0</span>
+  <span id="absentCount">Absent: 0</span>
+</div>
+
+<div class="drag-hint">💡 Tip: You can drag and drop seats to rearrange them</div>
+
+<div class="content-wrapper">
+  <div id="seatingArea" class="seating-area"></div>
+
+  <div id="studentList" class="student-list">
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
